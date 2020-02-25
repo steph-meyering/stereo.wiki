@@ -4,7 +4,7 @@ Welcome to the Soundcloud wiki!
 
 [SoundCloud Live](#)
 * [MVP list](MVP-list)
-* Schema
+* [Schema](Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
