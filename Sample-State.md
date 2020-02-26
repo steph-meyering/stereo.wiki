@@ -65,6 +65,12 @@
                 createdAt: 1529644463834,
             }
         }
-    }
+    },
+    ui: {},
+    errors: {
+        error1: ["error text"],
+        error2: ["more error text"],
+        },
+    session: { currentUserId: 1 },
 }
 ```
