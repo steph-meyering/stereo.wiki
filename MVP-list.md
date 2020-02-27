@@ -2,18 +2,34 @@
 
 SoundCloud is an online music distribution platform that enables its users to upload, stream, and share audio.
 
-## 1. Song CRUD
+## 1. Hosting on Heroku
+
+## 2. New account creation, login, and guest/demo login
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating chirps & likes)
+
+## 3. Song CRUD
 * User is able to upload songs
 * User is able to read/stream songs
-* User is able to edit/update song details.
+* User is able to edit/update song details
 * User is able to delete songs
-## 2. Playing songs with progress bar with continuous play
-* Currently playing song, footer nav bar persists across page navigation
+
+## 4. Playing songs with progress bar with continuous play
+* Currently playing song, persisting footer nav bar 
 * Next/random? song plays after currently playing song ends
 * Song progress bar with drag-able cursor
-## 3. Comments
-* 
-## 4. User pages
-## 5. Bonus: Wave Forms
-## 6. Bonus: Playlists
-## 7. Bonus: Likes
+
+## 5. Comments
+* Ability to comment on songs at specific timestamps
+* A comment auto-displays when currently playing song reaches comment timestamp
+
+## 6. User pages
+* Spotlight section for user's uploaded songs (if any)
+* Recent section displays users reposted songs 
+* Sidebar displays liked songs
+## 7. Production README
+## 8. Bonus: Wave Forms
+## 9. Bonus: Playlists
+## 10. Bonus: Likes
+## 11. Bonus: Shares
