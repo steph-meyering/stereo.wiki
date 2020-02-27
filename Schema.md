@@ -12,8 +12,6 @@
 | about           | text          |                           |
 | password_digest | string        | not null                  |
 | session_token   | string        | not null, indexed, unique |
-| profile_pic     | ActiveStorage |                           |
-| cover_pic       | ActiveStorage |                           |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
@@ -31,8 +29,6 @@
 | id          | integer       | not null, primary key |
 | artist_id   | integer       | not null, foreign key |
 | song_name   | string        | not null              |
-| cover_pic   | ActiveStorage |                       |
-| song_data   | ActiveStorage |                       |
 | genre       | string        | not null              |
 | created_at  | datetime      | not null              |
 | updated_at  | datetime      | not null              |
