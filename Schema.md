@@ -24,36 +24,48 @@
 
 ## songs
 
-| column name | data type     | details               |
-|-------------|---------------|-----------------------|
-| id          | integer       | not null, primary key |
-| artist_id   | integer       | not null, foreign key |
-| song_name   | string        | not null              |
-| genre       | string        | not null              |
-| created_at  | datetime      | not null              |
-| updated_at  | datetime      | not null              |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| artist_id   | integer   | not null, indexed, foreign key |
+| song_name   | string    | not null                       |
+| genre       | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
+* `artist_id` references `users`
+* index on `artist_id`
 
 ## comments
 
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key |
-| author_id      | integer   | not null, foreign key |
-| song_id        | integer   | not null, foreign key |
-| song_timestamp | integer   |                       |
-| body           | string    | max chars?            |
-| created_at     | datetime  | not null              |
-| updated_at     | datetime  | not null              |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | integer   | not null, primary key          |
+| author_id      | integer   | not null, indexed, foreign key |
+| song_id        | integer   | not null, indexed, foreign key |
+| song_timestamp | integer   |                                |
+| body           | string    | max chars?                     |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
 
+* `author_id` references `users`
+* `song_id` references `songs`
+* index on `author_id`
+* index on `song_id`
 * thoughts: best datatype to store song_timestamp? datetime? integer?
 
 ## shares
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| song_id     | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| song_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
+* `user_id` references `users`
+* `song_id` references `songs`
+* index on `user_id`
+* index on `song_id`
