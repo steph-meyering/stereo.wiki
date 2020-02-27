@@ -26,9 +26,14 @@ SoundCloud is an online music distribution platform that enables its users to up
 
 ## 6. User pages
 * Spotlight section for user's uploaded songs (if any)
-* Recent section displays users reposted songs 
-* Sidebar displays liked songs
+* Recent section displays users reposted songs (dependent on bonus spec 11)
+* Sidebar displays liked songs (dependent on bonus spec 10)
+* Sidebar displays a user's comments, along with song and timestamp
+
 ## 7. Production README
+
+***
+
 ## 8. Bonus: Wave Forms
 ## 9. Bonus: Playlists
 ## 10. Bonus: Likes
