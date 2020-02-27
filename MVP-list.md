@@ -35,6 +35,7 @@ SoundCloud is an online music distribution platform that enables its users to up
 ***
 
 ## 8. Bonus: Wave Forms
+* possible to switch with comments?
 ## 9. Bonus: Playlists
 ## 10. Bonus: Likes
 ## 11. Bonus: Reposts
