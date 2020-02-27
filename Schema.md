@@ -33,6 +33,7 @@
 | created_at  | datetime      | not null              |
 | updated_at  | datetime      | not null              |
 
+
 ## comments
 
 | column name    | data type | details               |
