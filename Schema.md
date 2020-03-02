@@ -2,7 +2,7 @@
 
 ## `users`
 
-| `**column name**` | **data type** | **details**                        |
+| `**column_name**` | `**data_type**` | `**details**`       |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
 | `username`        | string        | not null, indexed, unique |
@@ -24,7 +24,7 @@
 
 ## `songs`
 
-| **column name** | **data type** | **details**                        |
+| `**column_name**` | `**data_type**` | `**details**`       |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `artist_id`   | integer   | not null, indexed, foreign key |
@@ -38,7 +38,7 @@
 
 ## `comments`
 
-| **column name** | **data type** | **details**                        |
+| `**column_name**` | `**data_type**` | `**details**`       |
 |----------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
 | `author_id`      | integer   | not null, indexed, foreign key |
