@@ -66,7 +66,9 @@
             }
         }
     },
-    ui: {},
+    ui: {
+        loading: true/false
+    },
     errors: {
         error1: ["error text"],
         error2: ["more error text"],
