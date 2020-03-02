@@ -2,7 +2,7 @@
 
 ## `users`
 
-| `**column_name**` | `**data_type**` | `**details**`       |
+| **`column_name`** | **`data_type`** | **`details`**       |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
 | `username`        | string        | not null, indexed, unique |
