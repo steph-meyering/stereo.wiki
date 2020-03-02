@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## `users`
 
 | column name     | data type     | details                   |
 |-----------------|---------------|---------------------------|
@@ -22,7 +22,7 @@
 * thoughts:  create additional mini-profile-pic for use as comment icons
 
 
-## songs
+## `songs`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -36,7 +36,7 @@
 * `artist_id` references `users`
 * index on `artist_id`
 
-## comments
+## `comments`
 
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
@@ -54,9 +54,9 @@
 * index on `song_id`
 * thoughts: best datatype to store song_timestamp? datetime? integer?
 
-## shares
+## `shares`
 
-| column name | data type | details                        |
+| **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
