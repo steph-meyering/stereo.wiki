@@ -6,5 +6,5 @@ Welcome to the Soundcloud wiki!
 * [MVP list](MVP-list)
 * [Schema](Schema)
 * [Sample State](Sample-State)
-* Frontend routes and components
-* Backend routes
+* [Frontend Routes and Components](Frontend-Routes)
+* [Backend Routes](Backend-Routes)
