@@ -20,9 +20,9 @@ SoundCloud is an online music distribution platform that enables its users to up
 * Next/random? song plays after currently playing song ends
 * Song progress bar with drag-able cursor
 
-## 5. Comments (2 days)
-* Ability to comment on songs at specific timestamps
-* A comment auto-displays when currently playing song reaches comment timestamp
+## 5. Wave Forms (1.5 days)
+* Each song has waveform as progress bar
+* Song specific waveform is generated at upload, and stored in AWS
 
 ## 6. User pages (2 days)
 * Spotlight section for user's uploaded songs (if any)
@@ -34,8 +34,11 @@ SoundCloud is an online music distribution platform that enables its users to up
 
 ***
 
-## 8. Bonus: Wave Forms
-* possible to switch with comments?
+## 8. Bonus: Comments (2 days)
+* Ability to comment on songs at specific timestamps
+* A comment auto-displays when currently playing song reaches comment timestamp
+
 ## 9. Bonus: Playlists
 ## 10. Bonus: Likes
 ## 11. Bonus: Reposts
+## 12. Bonus: Follows
