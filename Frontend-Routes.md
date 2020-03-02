@@ -17,7 +17,7 @@ The following routes, defined in App, will render components between NavBar and 
 * /stream 
     * SongIndex
         * SongsIndexItem
-* /users/:userId
+* /:userId
     * ProfileComponent
     * SongIndex
         * SongsIndexItem
