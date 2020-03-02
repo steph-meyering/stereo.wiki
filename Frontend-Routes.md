@@ -8,25 +8,25 @@ Our components are organized as follows:
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
+* `/`
     * Splash
-* /login
+* `/login`
     * SessionForm
-* /signup
+* `/signup`
     * SessionForm
-* /stream 
+* `/stream`
     * SongIndex
         * SongsIndexItem
-* /:userId
+* `/:userId`
     * ProfileComponent
     * SongIndex
         * SongsIndexItem
     * UserSidebar
         * CommentsComponent
         * UserInfoComponent
-* /upload
+* `/upload`
     * SongUploadForm
-* /:userId/:songId
+* `/:userId/:songId`
     * SongShow
-* /:userId/:songId/edit
+* `/:userId/:songId/edit`
     * SongUploadForm
