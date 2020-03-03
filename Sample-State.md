@@ -70,8 +70,8 @@
         loading: true/false
     },
     errors: {
-        error1: ["error text"],
-        error2: ["more error text"],
+        session: ["login error text"],
+        error2: ["different error text"],
         },
     session: { currentUserId: 1 },
 }
