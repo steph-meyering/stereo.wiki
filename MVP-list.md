@@ -1,11 +1,12 @@
 # MVP List
 
-SoundCloud is an online music distribution platform that enables its users to upload, stream, and share audio.
+Stereo (Soundcloud clone) is an online music distribution platform that enables its users to upload, stream, and share audio.
 
 ## 1. Hosting on Heroku (1 day)
 
 ## 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
+* Modal for Login and Sign up form
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating chirps & likes)
 
