@@ -67,7 +67,8 @@
         }
     },
     ui: {
-        loading: true/false
+        loading: true/false,
+        modal: null
     },
     errors: {
         session: ["login error text"],
