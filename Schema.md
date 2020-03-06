@@ -28,7 +28,7 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `artist_id`   | integer   | not null, indexed, foreign key |
-| `song_title`   | string    | not null                       |
+| `title`   | string    | not null                       |
 | `genre`       | string    | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
